@@ -12,6 +12,10 @@ A Model Context Protocol (MCP) server that provides an interface to the Alpaca t
 - **Market Data**: Access real-time quotes and historical price data
 - **Asset Information**: Get details about tradable assets
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/laukikk-alpaca-mcp).
+
 ## Installation
 
 ### Installing via Smithery
